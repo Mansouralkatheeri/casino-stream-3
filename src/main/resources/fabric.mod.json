@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "streamcasino",
+  "version": "${version}",
+  "name": "Stream Raffle & Casino ULTRA",
+  "description": "Neon 3D/physics stream raffle & casino mini-game mod with Twitch/YouTube/TikTok chat integration, real Minecraft player skins, zero chat spam on-screen banners, and 12 animated games.",
+  "authors": [
+    "StreamCasino"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.streamcasino.StreamCasinoMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
